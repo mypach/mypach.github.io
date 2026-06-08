@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>แบบฟอร์มสมัครสมาชิก</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:'Segoe UI', sans-serif;
+    }
+
+    body{
+        background: linear-gradient(135deg,#4facfe,#00f2fe);
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        min-height:100vh;
+    }
+
+    .container{
+        background:#fff;
+        width:450px;
+        padding:30px;
+        border-radius:15px;
+        box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    h2{
+        text-align:center;
+        margin-bottom:20px;
+        color:#333;
+    }
+
+    .form-group{
+        margin-bottom:15px;
+    }
+
+    label{
+        display:block;
+        margin-bottom:5px;
+        font-weight:bold;
+        color:#555;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    select,
+    textarea{
+        width:100%;
+        padding:10px;
+        border:1px solid #ccc;
+        border-radius:8px;
+        font-size:15px;
+    }
+
+    textarea{
+        resize:none;
+        height:100px;
+    }
+
+    .radio-group,
+    .checkbox-group{
+        margin-top:5px;
+    }
+
+    .radio-group label,
+    .checkbox-group label{
+        display:inline;
+        margin-right:15px;
+        font-weight:normal;
+    }
+
+    button{
+        width:100%;
+        padding:12px;
+        background:#4facfe;
+        color:white;
+        border:none;
+        border-radius:8px;
+        font-size:16px;
+        cursor:pointer;
+        transition:0.3s;
+    }
+
+    button:hover{
+        background:#007bff;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>แบบฟอร์มสมัครสมาชิก</h2>
+
+    <form>
+
+        <!-- Text Box -->
+        <div class="form-group">
+            <label>ชื่อ-นามสกุล</label>
+            <input type="text" name="fullname"
+                   required
+                   minlength="3"
+                   placeholder="กรอกชื่อ-นามสกุล">
+        </div>
+
+        <!-- Email -->
+        <div class="form-group">
+            <label>อีเมล</label>
+            <input type="email" name="email"
+                   required
+                   placeholder="example@email.com">
+        </div>
+
+        <!-- Password -->
+        <div class="form-group">
+            <label>รหัสผ่าน</label>
+            <input type="password" name="password"
+                   required
+                   minlength="8"
+                   placeholder="อย่างน้อย 8 ตัวอักษร">
+        </div>
+
+        <!-- Radio Button -->
+        <div class="form-group">
+            <label>เพศ</label>
+            <div class="radio-group">
+                <input type="radio" name="gender" value="ชาย" required> ชาย
+                <input type="radio" name="gender" value="หญิง"> หญิง
+                <input type="radio" name="gender" value="อื่นๆ"> อื่นๆ
+            </div>
+        </div>
+
+        <!-- Checkbox -->
+        <div class="form-group">
+            <label>ความสนใจ</label>
+            <div class="checkbox-group">
+                <input type="checkbox" name="interest" value="กีฬา"> กีฬา
+                <input type="checkbox" name="interest" value="ดนตรี"> ดนตรี
+                <input type="checkbox" name="interest" value="เทคโนโลยี"> เทคโนโลยี
+            </div>
+        </div>
+
+        <!-- Select -->
+        <div class="form-group">
+            <label>จังหวัด</label>
+            <select required>
+                <option value="">-- เลือกจังหวัด --</option>
+                <option>กรุงเทพมหานคร</option>
+                <option>เชียงใหม่</option>
+                <option>ขอนแก่น</option>
+                <option>ศรีสะเกษ</option>
+                <option>ภูเก็ต</option>
+            </select>
+        </div>
+
+        <!-- Textarea -->
+        <div class="form-group">
+            <label>ความคิดเห็นเพิ่มเติม</label>
+            <textarea placeholder="กรอกข้อความ..."></textarea>
+        </div>
+
+        <!-- Checkbox ยอมรับเงื่อนไข -->
+        <div class="form-group">
+            <input type="checkbox" required>
+            ยอมรับเงื่อนไขและนโยบายการใช้งาน
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit">สมัครสมาชิก</button>
+
+    </form>
+</div>
+
+</body>
+</html>
